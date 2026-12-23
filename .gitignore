@@ -1,0 +1,5 @@
+.blood/
+*.o
+*.a
+*.out
+.DS_Store

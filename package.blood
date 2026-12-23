@@ -1,0 +1,9 @@
+/// EARLY PRE-ALPHA and UNAUDITED. Do not use in production.
+///
+/// `ml_kem`: pure Blood NIST FIPS 203 ML-KEM-768 post-quantum key encapsulation mechanism.
+/// Zero unsafe, zero FFI, zero third-party dependencies, zero heap allocations on core paths.
+Package {
+    name: "ml_kem"
+    version: "0.1.0"
+    caps: [.Random]
+}
