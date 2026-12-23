@@ -23,7 +23,7 @@ Pure Blood implementation of **NIST FIPS 203 ML-KEM-768** (`k = 3`, `q = 3329`, 
 Add `ml_kem` from Git using `blood pkg`:
 
 ```sh
-blood pkg add github:wavey-ai/ml-kem-blood@v0.1.0 --caps Random
+blood pkg add github:wavey-ai/ml-kem-blood@v0.1.0 --name ml_kem --caps Random
 blood pkg lock
 ```
 
@@ -36,7 +36,7 @@ Package {
     deps: [
         Dep {
             name: "ml_kem"
-            source: .Git { url: "https://github.com/wavey-ai/ml-kem-blood", tag: "v0.1.0" }
+            source: .Git { url: "https://github.com/wavey-ai/ml-kem-blood.git", tag: "v0.1.0" }
             caps: [.Random]
         }
     ]
